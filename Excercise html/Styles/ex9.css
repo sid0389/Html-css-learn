@@ -1,0 +1,30 @@
+.d1{
+    display:inline-block;
+}
+.b1{
+    background-color: rgb(204, 19, 19);
+    width:200px;
+    height:200px;
+    border:none;
+}
+.b2{
+    background-color:green;
+    border-radius: 250px;
+    width:200px;
+    height:200px;
+    border:none;
+}
+
+.box1{
+   border-width:1 px;
+   border-style:solid;
+   width:250px;
+   border-color:rgba(199, 192, 184, 0.632);
+  padding-left: 15px;
+  padding-bottom: 20px;
+}
+
+.p1{
+    display:block;
+    margin-bottom:15px;
+}

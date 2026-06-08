@@ -1,0 +1,35 @@
+.cat{
+    width:200px;
+    margin-right:10px;
+}
+.ca{
+    width: 200px;
+    height:200px;
+    object-position:right;
+    object-fit:cover;
+     margin-right:10px;
+}
+.t{
+    width: 200px;
+    height:200px;
+    object-position:right;
+    object-fit:cover;
+    border-radius:100px;
+    margin-right:10px;
+}
+.s1{
+    border-radius:6px;
+    width:180px;
+}
+.s2{
+    margin-top:10px;
+    margin-right: 5px;
+    border:none;
+    width:350px;
+    height:30px;
+    border-radius: 6px;
+    box-shadow:5px 5px 10px grey;
+}
+.s3{
+    margin-top:10px;
+}
