@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            16
+        </title>
+        <style>
+            .d1{
+                width:300px;
+            }
+            .i1{
+                width: 300px;
+            }
+            .thumbnail{
+                width: 300px;
+                position: relative;
+            }
+            .vt{
+                background-color: black;
+                color:white;
+                font-family: Roboto,Arial;
+                padding: 4px 8px;
+                font-size: 12px;
+                position: absolute;
+                bottom: 10px;
+                right:10px;
+                border-radius: 4px;
+            }
+            .lh{
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                position: relative;
+            }
+            .cp{
+                width:50px;
+                border-radius: 25px;
+                margin-right:10px ;
+            }
+            .video-title{
+                font-family: Roboto, Arial;
+                font-size:13px;
+                line-height: 20px;
+                font-weight: bold;
+            }
+            
+            .lh .tooltip{
+                position: absolute;
+                display: flex;
+                flex-direction: row;
+                box-shadow: 0 0 5px gray;
+                border: 0px none ;
+                border-radius: 8px;
+                align-items: center;
+                opacity: 0;
+                transition: opacity 0.15s;
+                pointer-events: none;
+            }
+            .lh:hover .tooltip{
+                opacity:1 ;
+                
+            }
+            .tooltip img{
+                margin-left:10px ;
+            }
+            .t{
+                margin-right: 10px;
+            }
+            .t1{
+                line-height: 1px;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+        <body>
+            <div class="d1">
+                <div class="thumbnail">
+                    <a href="https://www.youtube.com/watch?v=n2RNcPRtAiY"><img class="i1" src="C:\Users\Siddharth\OneDrive\ドキュメント\htmlcss-learn\Thumbnails\thumbnail-1.webp"></a>
+                    <div class="vt">14:20</div>
+                </div>
+                <div class="lh">
+                    <div class="channel-profile">
+                        <img class="cp" src="C:\Users\Siddharth\OneDrive\ドキュメント\htmlcss-learn\Thumbnails\channel-1.jpeg">
+                        <div class="tooltip">
+                            <div>
+                                <img class="cp" src="C:\Users\Siddharth\OneDrive\ドキュメント\htmlcss-learn\Thumbnails\channel-1.jpeg">
+                            </div>
+                            <div class="t"> 
+                                <p class="t1">Marques Brownlee</p>
+                                <p class="t2">15M subsrcibers</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-title">
+                        <p>Talking tech and AI with Google CEO Sundar Pichai!</p>
+                    </div>
+                </div>
+            </div>
+        </body>
+</html>

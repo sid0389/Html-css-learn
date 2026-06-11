@@ -1,0 +1,19 @@
+.d1{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+}
+.pf0{
+    width:100%;
+}
+.pfp0{
+    object-fit: cover;
+    object-position: top;
+}
+.pfp{
+    width:50px;
+    border-radius:50px;
+}
+.pf2{
+
+}

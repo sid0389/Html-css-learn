@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>12</title>
+        <style>
+            div{
+                font-family: Arial;
+            }
+            .maincontainer{
+                border-style:solid; 
+                border-width: 1px;
+                width: 300px;
+                border-radius: 5px;
+            }
+            .container{
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 12px 10px 12px;
+            }
+            .num{
+                font-weight: bold;
+                background-color: rgb(24, 98, 203);
+                color:white;
+                padding: 3px 12px 3px 12px;
+                border-radius:11px;
+            }
+            .main{
+                background-color: rgb(119, 56, 177);
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                padding: 16px;
+                align-items:center ;
+                margin-top: 20px;
+                margin-bottom: 20px;
+            }
+            .ls{
+                font-weight: bold;
+                color:white;
+                
+            }
+            .ms{
+                color:gray;
+            }
+            .bar{
+                height: 40px;
+                width: 700px;
+                border-style: none;
+                border-radius: 20px;
+                padding-left:45px;
+                font-size: 16px;
+            }
+            .rs{
+                color:white;
+            }
+            .db{
+                padding:12px 25px;
+                background-color: rgb(119, 56, 177);
+                color:white;
+                border-color:white;
+                border-radius: 6px;
+                font-weight: bold;
+                font-size: 15px;
+            }
+            .mainc{
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                justify-content: space-between;
+                width:500px;
+            }
+            .r1{
+                margin:16px 12px;
+            }
+            .r2{
+                flex:1;
+            }
+            .img{
+                width:80px;
+                border-radius: 40px;
+            }
+            .p1{
+                margin-top:6px;
+                margin-bottom: 6px;
+                color:rgba(114, 109, 109, 0.566);
+            }
+            .r3{
+                padding:8px 16px;
+                color:white;
+                background-color:rgb(54, 128, 213);
+            }
+        </style>
+    </head>
+    <body>
+        <div style="display: flex;flex-direction: row;margin-bottom:20px;">
+            <div style="background-color: lightblue;width:200px;">
+                200px
+            </div>
+            <div style="background-color: lightpink;width:75px;">
+                75px
+            </div>
+        </div>
+        <div style="display: flex;flex-direction: row;">
+            <div style="background-color: lightblue;width:50px;">
+                item1
+            </div>
+            <div style="background-color: lightpink;flex:1">
+                item2
+            </div>
+            <div  style="background-color: lightblue;width:75px;">
+                item3
+            </div>
+        </div>
+        <div style="display: flex;flex-direction: row;justify-content: space-between;margin-top: 20px;">
+            <div style="background-color: lightblue;">
+                item1
+            </div>
+            <div style="background-color: lightpink;">
+                item2
+            </div>
+            <div  style="background-color: lightblue;">
+                item3
+            </div>
+            <div style="background-color: lightpink;">
+                item4
+            </div>
+        </div>
+        <div style="display: flex;flex-direction: row;justify-content:space-between;height:50px;border:solid;border-color: gray;border-width: 1px;margin:20px;align-items:center;">
+            <div style="background-color: lightblue;">
+                item1
+            </div>
+            <div style="background-color:lightpink;">
+                item2
+            </div>
+        </div>
+        <div class="maincontainer" >
+            <div class="container">
+                <div>
+                    Home
+                </div>
+                <div class="num">
+                    14
+                </div>
+            </div>
+            <div class="container">
+                <div>
+                    Notifications
+                </div>
+                <div class="num">
+                    3
+                </div>
+            </div>
+            <div class="container">
+                <div>
+                    Messages
+                </div>
+                <div class="num">
+                    5
+                </div>
+            </div>
+        </div>
+        <div class="main">
+            <div class="ls">
+                Home
+            </div>
+            <div class="ms">
+                <input class="bar" type="text" placeholder="Search">
+            </div>
+            <div class="rs">
+                <button class="db">
+                      Download
+                </button>
+            </div>
+        </div>
+        <div class="mainc">
+                <div class="r1">
+                    <img class="img" src="C:\Users\Siddharth\OneDrive\ドキュメント\htmlcss-learn\Thumbnails\channel-3.jpeg">
+                </div>
+                <div class="r2">
+                    <strong>oliver</strong>
+                    <p class="p1">the cat</p>
+                    <p class="p1">Popular</p>
+                </div>
+                <div class="r3">
+                    Follow
+                </div>
+        </div>
+                <div class="mainc">
+                <div class="r1">
+                    <img class="img" src="C:\Users\Siddharth\OneDrive\ドキュメント\htmlcss-learn\Thumbnails\channel-3.jpeg">
+                </div>
+                <div class="r2">
+                    <strong>Mimi</strong>
+                    <p class="p1">Sleepy cat</p>
+                    <p class="p1">Popular</p>
+                </div>
+                <div class="r3">
+                    Follow
+                </div>
+        </div>
+        <div class="mainc">
+                <div class="r1">
+                    <img class="img" src="C:\Users\Siddharth\OneDrive\ドキュメント\htmlcss-learn\Thumbnails\channel-3.jpeg">
+                </div>
+                <div class="r2">
+                    <strong>Rex</strong>
+                    <p class="p1">Happy Bulldog</p>
+                    <p class="p1">Popular</p>
+                </div>
+                <div class="r3">
+                    Follow
+                </div>
+        </div>
+    </body>
+</html>

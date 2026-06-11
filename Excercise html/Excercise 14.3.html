@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>14.3</title>
+        <style>
+            .flexbox{
+                display:flex;
+                flex-direction: row;
+                justify-content: space-between;
+                position:fixed;
+                top:0;
+                right:0;
+                left:0;
+            }
+            .left-section{
+                display: flex;
+                align-items: center;
+            }
+            .fc{
+                margin-right:15px;
+            }
+            .i1{
+                width:60px;
+                border-radius: 30px;
+            }
+            .name{
+                font-weight: bold;
+            }
+            .right-section{
+                display: flex;
+                align-items: center;
+            }
+            .b1{
+                background-color: rgb(10, 122, 214);
+                border:none;
+                margin-right: 20px;
+                color:white;
+                padding:13px 14px;
+                border-radius: 5px;
+                font-weight: bold;
+            }
+            .b2{
+                background-color:rgb(231, 226, 226);
+                border:none;
+                font-weight: bold;
+                padding:13px 14px;
+                border-radius: 5px;
+            }
+        </style>
+    </head>
+    <body style="height: 3000px;">
+        <div class="flexbox">
+            <div class="left-section">
+                <div class="fc">
+                    <img class="i1" src="C:\Users\Siddharth\OneDrive\ドキュメント\htmlcss-learn\Thumbnails\channel-3.jpeg">
+                </div>
+                <div class="name">
+                    Oliver cat
+                </div>
+            </div>
+            <div class="right-section">
+                <button class="b1">Add Friend</button>
+                <button class="b2">Message</button>
+            </div>
+        </div>
+    </body>
+</html>
